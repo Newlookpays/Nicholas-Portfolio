@@ -1,4 +1,4 @@
-# AstroZen - Personal Portfolio Website
+# Nicholas - Personal Portfolio Website
 
 AstroZen is a minimalist, accessible and responsive portfolio template for your personal portfolio website. It is built with Astro and TailwindCSS.
 
