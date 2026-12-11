@@ -1,3 +1,4 @@
+
 import type { SiteConfig, SiteContent } from "../types";
 
 export const SITE_CONFIG: SiteConfig = {
@@ -20,7 +21,7 @@ export const SITE_CONFIG: SiteConfig = {
     { text: "Dribbble", href: "https://github.com/immois/astro-zen" },
   ],
   socialImage: "/zen-og.png",
-  canonicalURL: "https://astro-zen.vercel.app",
+  canonicalURL: "https://nicholasbenportfolio.vercel.app",
 };
 
 export const SITE_CONTENT: SiteContent = {
@@ -31,6 +32,7 @@ export const SITE_CONTENT: SiteContent = {
       "Developer based in San Francisco, USA. I specialize in UI design, web and mobile application development and maintenance.",
     email: "example@email.com",
   },
+
   experience: [
     {
       company: "Zalmart",
@@ -62,48 +64,42 @@ export const SITE_CONTENT: SiteContent = {
         "Developed and integrated a real-time vehicle tracking system using WebSockets, improving accuracy and data update in the application. This functionality increased user satisfaction by 30% and reduced customer service inquiries by 25%.",
     },
   ],
-  
-projects: [
-  {
-    name: "Infinix Smart 20 Price in Nigeria: Specs, Variants and How It Compares",
-    summary:
-      "An SEO-focused technology article covering product specifications, pricing, available variants and comparisons for Nigerian readers.",
-    linkPreview:
-      "https://docs.google.com/document/d/1TxVJ4y-NNkNPxv3fsTJIk0n4q1k4MHQ70ygzOycOt9Y/edit",
-    image: "/spotifu.png",
-  },
-  {
-    name: "Best Flea and Tick Treatments for Dogs: 2026 Guide",
-    summary:
-      "An informative SEO article helping readers understand flea and tick treatment options for dogs.",
-    linkPreview:
-      "https://docs.google.com/document/d/1kVzErRC_Xa5vbKyhEJaVgY2pAfap9WvAe1aN7Bl_yDE/edit",
-    image: "/shopify-clon.png",
-  },
-  {
-    name: "Your SaaS Brand Is Missing from AI Search. Here's How to Fix the Visibility Gap",
-    summary:
-      "An article exploring AI search visibility and practical ways SaaS brands can improve their presence in AI-powered search.",
-    linkPreview:
-      "https://drive.google.com/file/d/1w6eP58bxjyQ8R2qMQjU45Bk9PRwJGxIa/view",
-    image: "/clone-ig.png",
-  },
-  {
-    name: "Free Keyword Research Tools for Better SEO",
-    summary:
-      "A practical guide to keyword research tools, search volume, keyword difficulty and smarter SEO content planning.",
-    linkPreview:
-      "https://docs.google.com/document/d/12Fo4yQ92iIZdUh0qr5KnJQc1a1Lgf5c1rtcThiDqUOg/edit",
-    image: "/spotifu.png",
-  },
-],
-      name: "ClonTagram",
-      summary: "A social network that replicates the features of Instagram",
-      linkPreview: "/",
-      linkSource: "https://github.com/immois/astro-zen",
+
+  projects: [
+    {
+      name: "Infinix Smart 20 Price in Nigeria: Specs, Variants and How It Compares",
+      summary:
+        "An SEO-focused technology article covering product specifications, pricing, available variants and comparisons for Nigerian readers.",
+      linkPreview:
+        "https://docs.google.com/document/d/1TxVJ4y-NNkNPxv3fsTJIk0n4q1k4MHQ70ygzOycOt9Y/edit",
+      image: "/spotifu.png",
+    },
+    {
+      name: "Best Flea and Tick Treatments for Dogs: 2026 Guide",
+      summary:
+        "An informative SEO article helping readers understand flea and tick treatment options for dogs.",
+      linkPreview:
+        "https://docs.google.com/document/d/1kVzErRC_Xa5vbKyhEJaVgY2pAfap9WvAe1aN7Bl_yDE/edit",
+      image: "/shopify-clon.png",
+    },
+    {
+      name: "Your SaaS Brand Is Missing from AI Search. Here's How to Fix the Visibility Gap",
+      summary:
+        "An article exploring AI search visibility and practical ways SaaS brands can improve their presence in AI-powered search.",
+      linkPreview:
+        "https://drive.google.com/file/d/1w6eP58bxjyQ8R2qMQjU45Bk9PRwJGxIa/view",
       image: "/clone-ig.png",
     },
+    {
+      name: "Free Keyword Research Tools for Better SEO",
+      summary:
+        "A practical guide to keyword research tools, search volume, keyword difficulty and smarter SEO content planning.",
+      linkPreview:
+        "https://docs.google.com/document/d/12Fo4yQ92iIZdUh0qr5KnJQc1a1Lgf5c1rtcThiDqUOg/edit",
+      image: "/spotifu.png",
+    },
   ],
+
   about: {
     description: `
       Hi, I’m Alejandro Múnez, a passionate Mobile and Web Developer with a knack for crafting seamless digital experiences. With a strong background in both Android and iOS development, as well as front-end web technologies, I thrive in the intersection where creativity meets technology.
@@ -113,5 +109,3 @@ projects: [
     image: "/alejandro-big.jpg",
   },
 };
-
-// #5755ff
