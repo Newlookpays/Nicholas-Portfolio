@@ -62,22 +62,41 @@ export const SITE_CONTENT: SiteContent = {
         "Developed and integrated a real-time vehicle tracking system using WebSockets, improving accuracy and data update in the application. This functionality increased user satisfaction by 30% and reduced customer service inquiries by 25%.",
     },
   ],
-  projects: [
-    {
-      name: "Spotifu Music",
-      summary: "A music streaming app that emulates Spotify's core features.",
-      linkPreview: "/",
-      linkSource: "https://github.com/immois/astro-zen",
-      image: "/spotifu.png",
-    },
-    {
-      name: "Shopp App",
-      summary: "An e-commerce platform that replicates Shopify's key features.",
-      linkPreview: "/",
-      linkSource: "https://github.com/immois/astro-zen",
-      image: "/shopify-clon.png",
-    },
-    {
+  
+projects: [
+  {
+    name: "Infinix Smart 20 Price in Nigeria: Specs, Variants and How It Compares",
+    summary:
+      "An SEO-focused technology article covering product specifications, pricing, available variants and comparisons for Nigerian readers.",
+    linkPreview:
+      "https://docs.google.com/document/d/1TxVJ4y-NNkNPxv3fsTJIk0n4q1k4MHQ70ygzOycOt9Y/edit",
+    image: "/spotifu.png",
+  },
+  {
+    name: "Best Flea and Tick Treatments for Dogs: 2026 Guide",
+    summary:
+      "An informative SEO article helping readers understand flea and tick treatment options for dogs.",
+    linkPreview:
+      "https://docs.google.com/document/d/1kVzErRC_Xa5vbKyhEJaVgY2pAfap9WvAe1aN7Bl_yDE/edit",
+    image: "/shopify-clon.png",
+  },
+  {
+    name: "Your SaaS Brand Is Missing from AI Search. Here's How to Fix the Visibility Gap",
+    summary:
+      "An article exploring AI search visibility and practical ways SaaS brands can improve their presence in AI-powered search.",
+    linkPreview:
+      "https://drive.google.com/file/d/1w6eP58bxjyQ8R2qMQjU45Bk9PRwJGxIa/view",
+    image: "/clone-ig.png",
+  },
+  {
+    name: "Free Keyword Research Tools for Better SEO",
+    summary:
+      "A practical guide to keyword research tools, search volume, keyword difficulty and smarter SEO content planning.",
+    linkPreview:
+      "https://docs.google.com/document/d/12Fo4yQ92iIZdUh0qr5KnJQc1a1Lgf5c1rtcThiDqUOg/edit",
+    image: "/spotifu.png",
+  },
+],
       name: "ClonTagram",
       summary: "A social network that replicates the features of Instagram",
       linkPreview: "/",
